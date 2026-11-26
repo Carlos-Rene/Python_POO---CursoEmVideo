@@ -21,7 +21,8 @@ Python_POO---CursoEmVideo/
 ├── ex010/
 ├── ex011/
 ├── ex012/
-│
+├── ex013/
+|
 ├── .gitignore
 └── README.md
 ```
@@ -50,4 +51,4 @@ Consolidar os conhecimentos em Python por meio da resolução de exercícios pr�
 
 ---
 
-**Repositório de estudos — Python | Programação Orientada a Objetos** 
+**Repositório de estudos — Python | Programação Orientada a Objetos**
