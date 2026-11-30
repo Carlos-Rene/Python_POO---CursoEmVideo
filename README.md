@@ -25,6 +25,7 @@ Python_POO---CursoEmVideo/
 │   ├── ex013/
 │   ├── ex014/
 │   └── ex015/
+│   └── ex016/
 │
 ├── .gitignore
 └── README.md
@@ -52,12 +53,12 @@ Consolidar os conhecimentos em Python por meio da resolução de exercícios pr�
 - Polimorfismo;
 - Relacionamento entre classes.
 
-## ▶️ Como Executar
+## 📦 Dependências
 
-Na maioria dos exercícios, utilizo o método inspect da biblioteca Rich para inspecionar classes.
+As bibliotecas externas utilizadas nos exercícios podem ser instaladas com:
 
 ```text
-pip install -m rich
+python -m pip install rich pwinput
 ```
 
 ### Repositório de estudos — Python | Programação Orientada a Objetos
