@@ -25,8 +25,9 @@ class ContaBancaria:
 
     #solicitação e transformação da senha
     def pede_senha(self):
+        import pwinput
 
-        senha = input("Senha: ").strip()
+        senha = pwinput.pwinput(prompt="Senha: ")
 
         return sha256(senha.encode("utf-8")).hexdigest()
 
