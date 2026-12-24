@@ -58,7 +58,7 @@ Consolidar os conhecimentos em Python por meio da resolução de exercícios pr�
 As bibliotecas externas utilizadas nos exercícios podem ser instaladas com:
 
 ```text
-python -m pip install rich pwinput
+python -m pip install rich pwinput babel
 ```
 
 ### Repositório de estudos — Python | Programação Orientada a Objetos
